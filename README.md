@@ -2,7 +2,9 @@
 
 A privacy-friendly browser playground for the official [xAI Grok API](https://docs.x.ai/docs/models). Paste your own API key, pick a current Grok model, and stream a chat reply. The page is a static site: your key stays in the browser and is sent only to `https://api.x.ai`.
 
-**Live demo:** published from this repository. The URL is added here when the site is deployed.
+**Live demo:** https://fast-plateau-7qjvuag.tmp.now
+
+That address is a temporary Vercel deployment of this site. Claim it into your Vercel account to keep it online. It does not use any existing domain.
 
 Built with Grok.
 
@@ -48,4 +50,4 @@ Create a key at [console.x.ai](https://console.x.ai). The model list follows the
 
 ## 中文简介
 
-这是一个在浏览器里直接调用 xAI Grok API 的静态小工具。API 密钥只保存在你的浏览器里（默认 `sessionStorage`，勾选后改为 `localStorage`），聊天请求直接发往 `https://api.x.ai`，不会经过本项目的服务器。本地运行：安装 Node.js 22 后执行 `npm install` 和 `npm run dev`。在线演示见上方链接。本项目使用 Grok 编写。
+这是一个在浏览器里直接调用 xAI Grok API 的静态小工具。API 密钥只保存在你的浏览器里（默认 `sessionStorage`，勾选后改为 `localStorage`），聊天请求直接发往 `https://api.x.ai`，不会经过本项目的服务器。本地运行：安装 Node.js 22 后执行 `npm install` 和 `npm run dev`。在线演示：https://fast-plateau-7qjvuag.tmp.now （临时地址，需要在 Vercel 账户中认领后才能长期保留）。本项目使用 Grok 编写。
